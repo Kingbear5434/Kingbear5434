@@ -1,9 +1,9 @@
 # Hi, I'm Christopher 👋
 
-**IT Support & Cybersecurity · Homelab Builder · Automation Tinkerer**
+**IT Support & Cybersecurity · AI Tool Builder · Homelab Builder**
 📍 Mount Rainier, Maryland (DC area)
 
-I am a freelance IT support specialist, self-employed since 2020, with an IT/cybersecurity focus. I learn by building: home labs, automation workflows, and tools that solve real problems, through self-directed lab work.
+I am a freelance IT support specialist, self-employed since 2020, with an IT/cybersecurity focus. I learn by building: home labs, automation workflows, and tools that solve real problems, through self-directed lab work. I also run **1934 Systems**, the umbrella for the software and AI projects I am building.
 
 ## 🏅 Certifications
 
@@ -33,13 +33,17 @@ I am pursuing the Maryland Certified Peer Recovery Specialist (CPRS) credential 
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=black)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=black)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square)
 
-## 🔭 What I'm working on
+## 🔭 What I'm building now
 
+- **PracticePilot AI** — a practice-management assistant for behavioral-health practices, in active development: a desktop app with scheduling, notes, invoicing, and a local AI assistant. Built and tested with fictional data only — not a HIPAA product.
+- **ClipForge & VideoForge** — my own video-production tools: ClipForge for clip editing and VideoForge for AI-assisted video creation, built for my content channels.
+- **Life Resource Network** — an in-progress web platform connecting people to local help — food, housing, benefits, legal aid — piloting in Prince George's County and Montgomery County, MD, Washington DC, and Northern Virginia.
+- **Home-lab AI ecosystem** — a self-hosted stack on my NAS (100+ containerized services, local AI with Ollama, media pipeline, monitoring, backups), plus a coordinated team of AI agents that helps me run projects day to day.
 - **Cybersecurity home lab** — a working defensive-security environment: Splunk SIEM, Security Onion network monitoring, Nessus/Nmap vulnerability workflows, and pfSense firewall segmentation, documented end to end like real SOC operations. All self-directed lab work.
 - **Automation projects** — n8n workflows and Python scripts that handle the repetitive stuff: media processing with FFmpeg, voice-AI experiments, and homelab glue code.
 
