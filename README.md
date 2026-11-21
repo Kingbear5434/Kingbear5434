@@ -38,11 +38,20 @@ I am pursuing the Maryland Certified Peer Recovery Specialist (CPRS) credential 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square)
 
+## 🧠 Local AI lab
+
+Everything below runs **locally on my own hardware** (Ryzen desktop + home-lab NAS) — free and open-source first, no cloud AI subscriptions.
+
+- **Model runners:** Ollama · LM Studio · Jan · GPT4All · AnythingLLM · Open WebUI
+- **Expanding the bench:** Llama Windows (Hugging Face × ggml-org) · Lemonade (AMD Ryzen/Radeon) · KoboldCpp · Atomic Chat
+- **Voice & TTS:** Kokoro · Piper · Parler-TTS · GPT-SoVITS · OpenVoice · RVC — adding Chatterbox, Pocket TTS, and Qwen3-TTS
+- **Research tooling:** GPT Researcher · STORM · PaperQA2 · Semantic Scholar
+
 ## 🔭 What I'm building now
 
 - **PracticePilot AI** — a practice-management assistant for behavioral-health practices, in active development: a desktop app with scheduling, notes, invoicing, and a local AI assistant. Built and tested with fictional data only — not a HIPAA product.
 - **ClipForge & VideoForge** — my own video-production tools: ClipForge for clip editing and VideoForge for AI-assisted video creation, built for my content channels.
-- **Life Resource Network** — an in-progress web platform connecting people to local help — food, housing, benefits, legal aid — piloting in Prince George's County and Montgomery County, MD, Washington DC, and Northern Virginia.
+- **Life Resource Network** — a web platform connecting people to local help — food, housing, benefits, legal aid — launched November 2026, piloting in Prince George's County and Montgomery County, MD, Washington DC, and Northern Virginia.
 - **Home-lab AI ecosystem** — a self-hosted stack on my NAS (100+ containerized services, local AI with Ollama, media pipeline, monitoring, backups), plus a coordinated team of AI agents that helps me run projects day to day.
 - **Cybersecurity home lab** — a working defensive-security environment: Splunk SIEM, Security Onion network monitoring, Nessus/Nmap vulnerability workflows, and pfSense firewall segmentation, documented end to end like real SOC operations. All self-directed lab work.
 - **Automation projects** — n8n workflows and Python scripts that handle the repetitive stuff: media processing with FFmpeg, voice-AI experiments, and homelab glue code.
