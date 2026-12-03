@@ -12,6 +12,12 @@ I am a freelance IT support specialist, self-employed since 2020, with an IT/cyb
 
 **Verify my badges:** [Credly profile](https://www.credly.com/users/christopher-bias.1079f663)
 
+## 🏢 Professional Affiliations
+
+- **Freelancers Union** — Member, 2026–Present
+- **Blacks in Technology Foundation** — Member, 2026–Present
+- **Synergies Work Community Hub** — Member, 2026–Present
+
 ## 🤝 Peer Support
 
 Peer Support Ethics Training (PG County, Sept 2026); CPRS in progress — not yet certified. Member: MPAC, NAMI, MHAMD, AAPD REV UP.
@@ -33,7 +39,7 @@ I am pursuing the Maryland Certified Peer Recovery Specialist (CPRS) credential 
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=black)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=black)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square)
